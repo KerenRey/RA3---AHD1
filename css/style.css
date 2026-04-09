@@ -1,0 +1,47 @@
+body{
+    height: 100vh;
+    background-image: url(https://images.unsplash.com/photo-1507525428034-b723cf961d3e);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+section{
+    margin: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+}
+#divResultado, #listResume {
+    background: rgba(255,255,255,0.9);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.divDesign{
+    padding: 5px;
+}
+ 
+.input {
+  background-color: #eee;
+  border: none;
+  padding: 1rem;
+  font-size: 1rem;
+  width: 13em;
+  border-radius: 1rem;
+  color: lightcoral;
+  box-shadow: 0 0.4rem #dfd9d9;
+  cursor: pointer;
+}
+
+.input-wrapper input:focus {
+  outline-color: #f08080;
+}
+
+.box{
+    margin: 5px;
+    padding: 5px;
+    background: linear-gradient(90deg,rgba(240, 128, 128, 1) 0%, rgba(255, 246, 166, 1) 100%);;
+    border: 0px transparent;
+    border-radius: 5px;
+}
